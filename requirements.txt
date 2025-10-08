@@ -1,2 +1,4 @@
-flake8==5.0.4
-Django==3.2.16
+asgiref==3.10.0
+Django==5.2.7
+pytz==2025.2
+sqlparse==0.5.3
